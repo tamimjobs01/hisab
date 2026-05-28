@@ -1,0 +1,6 @@
+{
+  "name": "Pocket Hisab - Expense Tracker",
+  "description": "A secure, fully offline personal finance and expense tracker supporting Bangla & English, with local backup utilities and built-in calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

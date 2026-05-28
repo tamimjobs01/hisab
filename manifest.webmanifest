@@ -1,0 +1,25 @@
+{
+  "name": "পকেট হিসাব - Expense Tracker",
+  "short_name": "Pocket Hisab",
+  "description": "সহজ ও আধুনিক খরচ ট্র্যাকার - Modern offline expense tracker app with Bangla & English.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "orientation": "portrait-primary",
+  "categories": ["finance", "utilities"],
+  "icons": [
+    {
+      "src": "https://img.icons8.com/nolan/256/money-bags.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://img.icons8.com/nolan/512/money-bags.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
